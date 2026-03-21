@@ -1,0 +1,4195 @@
+ 
+ 
+ 
+Manav Rachna University, 
+Faridabad 
+ 
+ 
+ 
+ 
+REPORT ON  
+NET PROMOTER SCORE 
+2026 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Preface 
+Manav Rachna University (MRU) stands as a shining example of brilliance in higher 
+education, steadfast to encouraging innovation, research, and rounded development of its 
+students. With an inheritance of academic infusion and a binder to cherishing creation of 
+responsible future leaders, MRU endures to set its benchmarks in eminence education. 
+ 
+At MRU, we truly rely on the value that education is not refined to classroom teaching but 
+much beyond that. Our student-centric methodology revolves around holistic development 
+on areas like knowledge, skills, and values that concoct students to outshine in whichever 
+area they choose to venture into. The university’s well-crafted infrastructure, prudently 
+designed curriculum and premeditated academic framework, warrants an uninterrupted 
+culture of learning. 
+ 
+By executing the universally acknowledged assessment method, like the Net Promoter Score 
+(NPS), which we address as SENTIMETER-We Are Listening, we intend to hear our 
+student’s voice. At Manav Rachna University we launched the NPS survey on March 19, 
+2025 with more than 300 students witnessing its unveiling and filling it up.   
+We are looking forward to earmark areas for improvisation that lead to student satisfaction. 
+The sole purpose of conducting the survey is to ensure that we implement our strategies in 
+inclusivity of our student’s necessities. We actively engage with all our stakeholders to 
+augment our educational programs, research initiatives, and overall campus experience. 
+I sincerely appreciate the invaluable support of the School Deans, Heads of Departments, 
+Faculty NPS Champions and the entire Student NPS Ambassadors team for their dedication 
+and efforts in facilitating the implementation process. 
+  
+Prof.(Dr.) Yogita Sharma 
+Dean Students Welfare 
+Manav Rachna University 
+ 
+ 
+ 
+ 
+ 
+ 
+Index 
+ 
+1. Executive Summary 
+● Purpose of the NPS report 
+ 
+● Key findings and highlights 
+ 
+● Overall NPS score 
+ 
+2. Introduction 
+● What is NPS, and why is it important for universities? 
+ 
+● Objectives of the survey 
+ 
+● Target audience (students, alumni, faculty, etc.) 
+ 
+3. Survey Methodology 
+● Survey design and question format 
+ 
+● Sample size and distribution 
+ 
+● Data collection process 
+ 
+4. NPS Calculation 
+● Formula and explanation 
+ 
+● Categorization: Promoters (9-10), Passives (7-8), Detractors (0-6) 
+ 
+● Overall NPS calculation formula 
+ 
+5. University-Wide NPS Score & Analysis 
+● Overall NPS Score 
+ 
+● Trend analysis (if historical data is available) 
+ 
+● Comparison with industry benchmarks 
+ 
+6. School-Wise NPS Analysis 
+● NPS breakdown by each school (e.g., School of Engineering, School of Business, 
+etc.) 
+ 
+● Highest and lowest NPS scoring schools 
+ 
+● Key drivers for satisfaction and dissatisfaction 
+ 
+7. Program-Wise NPS Analysis 
+● NPS breakdown by different programs (e.g., B.Tech, MBA, BBA, M.Sc., etc.) 
+ 
+● Comparative analysis of UG vs. PG programs 
+ 
+● Identification of strengths and improvement areas 
+ 
+8. Year-Wise NPS Analysis 
+● NPS trends for First-Year, Second-Year, Third-Year, and Final-Year students 
+ 
+● Analysis of changing student perceptions over time 
+ 
+● Transition from student to alumni feedback (if applicable) 
+ 
+9. Key Findings & Insights 
+● Common themes from feedback 
+ 
+● Strengths: What students appreciate most 
+ 
+● Weaknesses: Areas needing improvement 
+ 
+10. Recommendations & Action Plan 
+● Strategies to improve student satisfaction 
+ 
+● Interventions for schools/programs with lower NPS 
+ 
+● Actionable steps for university administration 
+ 
+11. Conclusion 
+● Summary of key insights 
+ 
+● Final recommendations 
+ 
+● Future steps for continuous improvement 
+ 
+12. Appendices & Supporting Data 
+● Raw survey data (Comments) 
+ 
+● Additional charts and visualizations 
+ 
+● References and sources 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Executive summary  
+ 
+The Net Promoter Score survey was conducted amongst all the five schools of Manav Rachna 
+University. Total number of participants was 2608 which encompasses practically 84% of 
+the entire student strength at MRU. 
+  
+The Net Promoter Score (NPS) for Manav Rachna University stands at -19.9, demonstrating 
+substantial latitude for progression in overall student satisfaction. The survey outcomes 
+divulge that 25.95% of student respondents are promoters, reflecting a fragment of those 
+who feel a sense of belongingness towards MRU and are highly gratified with the university’s 
+overall offerings and share prospective recommendations to the outside world. However, 
+28.18% plunge into the passive category, indicating that they carry a neutral stance for MRU 
+and are not the fervent advocates of the institution. 
+  
+A concerning 45.85% are detractors, demonstrating a considerable share of students who 
+are disgruntled on specific aspects related to the university and have some bitter experiences 
+in terms of facilities at MRU. These data come from key areas that necessitate instantaneous 
+attention, such as academic programs, examination process, IT services, and campus 
+facilities, to augment the inclusive student experience, that ultimately expand the university’s 
+reputation among existing students and prospects. Addressing the concerns of detractors 
+while doing some more fruitful things cited by the student’s will be vital in advancing MRU’s 
+image and nurturing an additional student-centric environment. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Introduction 
+What is NPS? 
+Net Promoter Score (NPS) is a measure of customer satisfaction and loyalty, calculated 
+based on responses to the question: "How likely are you to recommend MRU to a friend 
+or colleague?" on a scale of 0-10. 
+● Promoters (9-10): Highly satisfied students 
+● Passives (7-8): Neutral students 
+● Detractors (0-6): Dissatisfied students 
+NPS is calculated as: 
+NPS = (% Promoters - % Detractors) 
+2.2 Objective of the Report 
+● Evaluate student satisfaction across different academic divisions. 
+● Identify strong and weak areas in the university’s offerings. 
+● Provide actionable recommendations for improvement. 
+ 
+ 
+3. Survey Methodology 
+● Survey Period:  
+● Total Responses: 2608 
+● Survey Medium: QR Code 
+● Respondents: Students across various schools, programs, and years 
+● Questionnaire Structure: General satisfaction, faculty quality, infrastructure, 
+curriculum, extracurricular activities,registrar office,industry 
+collaborations,mentor support,etc 
+ 
+Manav Rachna University NPS Score 
+● Overall NPS Score: -19.9 
+ 
+ 
+ 
+ 
+Historical Trend Analysis: [Graphs showing yearly NPS trends] 
+ 
+ 
+Category  
+Number of Students 
+Percentage  
+Promoters 
+677 
+25.95 
+Detractors 
+1196 
+45.85 
+Passives 
+735 
+28.18 
+ 
+The dataset classifies students into three categories based on engagement or satisfaction: 
+● Promoters (677 students, 25.95%) – These students are highly engaged and actively 
+enthusiastic about their learning experience. The percentage reflects a smaller proportion 
+of students actively promoting the experience, this is highly critical and suggests that 
+engagement strategies need improvement. 
+● Passives (735 students, 28.18%) – These students are satisfied but neutral and may not be 
+actively promoting their experience. A large chunk of students are neutral, which means 
+they could potentially be converted into promoters with the right strategies. 
+● Detractors (1196 students, 45.85%) – These students are totally disengaged or 
+dissatisfied by the university offerings. Approximately half of the students fall into the 
+detractor 
+category, 
+indicating 
+dissatisfaction 
+or 
+disengagement. 
+ 
+An NPS of -19.90 is considered very low, which indicates that there are more detractors 
+than promoters. 
+ 
+Here are the key insights from the year-wise comparison (2025 vs 2026) of Promoters, 
+Detractors, and Passives: 
+1. Promoters Increased 
+● 2025: 24.07% 
+ 
+● 2026: 25.96% 
+ 
+● Change: +1.89 percentage points 
+ 
+Insight: 
+ There is a small improvement in students who strongly recommend the university. This 
+may indicate better experiences related to teaching quality, campus facilities, or student 
+services. 
+ 
+2. Detractors Decreased 
+● 2025: 47.57% 
+ 
+● 2026: 45.86% 
+ 
+● Change: −1.71 percentage points 
+ 
+Insight: 
+Although there is a slight decrease, almost 46% of students remain dissatisfied or unlikely to 
+recommend the university. This suggests there are still significant concerns affecting student 
+perception. 
+ 
+3. Passives Slightly Decreased 
+● 2025: 28.36% 
+ 
+● 2026: 28.18% 
+ 
+● Change: −0.18 percentage points 
+ 
+Insight: 
+ Nearly one-third of students are neutral. These students are not dissatisfied but also not 
+enthusiastic enough to recommend the university. 
+This group represents the largest opportunity for improvement, because they can potentially 
+become promoters with relatively small improvements. 
+ 
+4. Net Promoter Score (NPS) Trend 
+NPS = Promoters − Detractors 
+● 2025 NPS: 24.07 − 47.57 = −23.50 
+ 
+● 2026 NPS: 25.96 − 45.86 = −19.90 
+ 
+Insight: 
+● NPS improved by ~3.6 points. 
+ 
+● The Net Promoter Score improved slightly, but it is still negative, meaning more 
+students are dissatisfied than satisfied. 
+ 
+5. Overall Insight 
+● Student perception of the university improved slightly from 2025 to 2026, but the high 
+proportion of detractors indicates that improving the overall student experience 
+should remain a key priority. 
+ 
+Reasons Mentioned by the Students regarding Where we 
+have Failed??? 
+● 
+nfrastructure and Facilities: There is a strong need for improvement in lab 
+computers/equipment, washrooms (cleanliness, hygiene, working doors/fixtures), working 
+ACs/fans in classrooms, proper seating/furniture, and reliable Wi-Fi connectivity across the 
+campus. 
+● 
+Attendance Policy: The strict 75% attendance criterion (or higher in some cases) is a major 
+concern, with many students requesting relaxation, particularly for those with long 
+commutes, involvement in events/internships, or for general well-being. 
+● 
+Placements and Internships: Students report a lack of good placement opportunities, 
+especially for core fields, and insufficient support for securing internships. The majority of 
+companies coming to campus are for sales/marketing roles. 
+● 
+Parking and Security: Parking space is frequently inadequate, causing rush and delays, and 
+there are concerns about security in the parking areas, including theft and unruly student 
+behavior. 
+● 
+Crowd and Environment: A significant number of responses highlight the presence of an 
+'unruly,' 'unfiltered,' 'indisciplined,' or 'illiterate' crowd, which negatively impacts the campus 
+environment and safety. 
+● 
+Academic Stress and Timetable: Students complain about academic pressure, heavy 
+assignment loads, early and long class timings (e.g., 8:10 AM to 4:00 PM), and a lack of time 
+for self-study or skill development. 
+● 
+Faculty and Management: Issues include unsupportive or rude faculty members, poor 
+communication, slow and inefficient administrative processes, and a perception that 
+management is more focused on fees than student welfare. 
+● 
+Events and Student Life: Many feel there is a lack of quality cultural and sports events, with 
+some events being poorly managed or canceled, and attendance being heavily enforced for 
+participation. 
+Areas of Improvement Mentioned by Students 
+ 
+● 
+Infrastructure and Facilities: The most common theme is the need to improve washrooms 
+(cleanliness, hygiene, soap, sanitary napkin dispensers), labs (equipment, functional 
+computers/desktops, LAN connectivity, power sockets/charging points), classrooms (broken 
+benches/chairs, rattling fans, functional projectors, AC), and general campus facilities like 
+WiFi connectivity, water coolers, and dustbins. 
+● 
+Academics and Learning Experience: Respondents want more focus on practical learning, 
+industry 
+exposure 
+(visits, 
+updated 
+syllabus, 
+hands-on 
+projects, 
+industry-relevant 
+courses/certifications), 
+better 
+teaching 
+methods 
+(less 
+presentation-only, 
+more 
+interactive/innovative), and more guidance on research and Ph.D. processes. 
+● 
+Placements and Career Support: A high number of students requested stronger placement 
+opportunities, better company recruitment (with high packages and diverse profiles), more 
+internships, and placement preparation starting from earlier semesters. 
+● 
+Administrative and Management Issues: Key areas of improvement include making the 
+attendance criteria more flexible (especially for students with internships/startups), starting 
+morning classes later (9 AM instead of 8 AM), improving the ERP system, better 
+management/coordination of events and fests, and addressing parking and traffic 
+management issues. 
+● 
+Extracurricular 
+and 
+Student 
+Life: 
+Students 
+requested 
+an 
+increase 
+in 
+sports 
+activities/equipment/grounds, more fests/events that are better organized and funded, better 
+canteen food quality, and a better environment/crowd discipline. 
+ 
+Student Likings about MRU 
+● 
+Supportive Faculty and Guidance: The most common positive feedback is about the 
+supportive, knowledgeable, friendly, and cooperative faculty members and staff who provide 
+good guidance, making students feel protected and ensuring a friendly environment. 
+● 
+Practical and Industry-Oriented Learning: Many respondents highlight the strong focus on 
+practical learning, industry exposure, skill development, real-world projects, internships, 
+modern labs, and research opportunities that prepare students to be career-ready. 
+● 
+Infrastructure and Campus: Respondents appreciate the good/modern/beautiful 
+infrastructure, campus environment, and available facilities like labs, libraries, and resources. 
+● 
+Positive Environment and Culture: Students like the friendly/cooperative/positive/stress-
+free/inclusive environment, good academic culture, and opportunities for extracurricular 
+activities, events, and holistic development. 
+● 
+Academics and Curriculum: Good quality of education, well-structured and up-to-date 
+curriculum, teaching methodology, and academic rigor are mentioned as reasons to choose 
+MRU. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+School-Wise  
+NPS Analysis 
+2026 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+School-Wise NPS Analysis 
+ 
+  
+Prom
+otors 
+%Pro
+moters 
+Detra
+ctors 
+%Detr
+actor 
+Total 
+respon
+dent 
+NPS 
+Score 
+PASS
+IVES 
+PASSI
+VES% 
+School of 
+Education & 
+Humanities 
+57 
+22.35 
+107 
+41.96 
+255 
+-
+19.61 
+91 
+35.69 
+School of 
+Engineering 
+360 
+25.48 
+636 
+45.01 
+1413 
+-
+19.53 
+417 
+29.51 
+School of Law 
+127 
+25.92 
+250 
+51.02 
+490 
+-
+25.10 
+113 
+23.06 
+School of 
+Management & 
+commerce 
+108 
+27.07 
+191 
+47.87 
+399 
+-
+20.80 
+100 
+25.06 
+School of 
+Sciences 
+25 
+47.17 
+14 
+26.42 
+53 
+20.75 14 
+26.42 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Year Wise NPS Analysis across School  
+ 
+ 
+School of Sciences is the Strongest Performer 
+● 2025: 15.22 
+ 
+● 2026: 20.75 
+ 
+Insight: 
+ This is the only school with a positive NPS and it improved further in 2026. Students from 
+the School of Sciences are more satisfied and more likely to recommend the university 
+compared to other schools. 
+ 
+School of Engineering Shows the Biggest Improvement 
+● 2025: -29.38 
+ 
+● 2026: -19.53 
+ 
+Insight: 
+ Engineering improved by ~9.85 points, which is the largest improvement among all 
+schools. This suggests recent initiatives or improvements are positively impacting 
+student experience. 
+ 
+ School of Business Also Improved 
+● 2025: -25.60 
+ 
+● 2026: -20.80 
+ 
+Insight: 
+ There is moderate improvement (~4.8 points), but the score remains negative, indicating 
+more detractors than promoters. 
+School of Law Remains Almost Unchanged 
+● 2025: -25.63 
+ 
+● 2026: -25.10 
+ 
+Insight: 
+ Very little change, meaning student perception has remained consistently low and may 
+require focused interventions. 
+School of Education & Humanities Declined 
+● 2025: -3.33 
+ 
+● 2026: -19.61 
+ 
+Insight: 
+ This is the largest decline (~16 points). It moved from near-neutral NPS to strongly 
+negative, indicating growing dissatisfaction among students. 
+ 
+ Overall University Insight 
+● 4 out of 5 schools still have negative NPS, meaning detractors exceed promoters. 
+ 
+● School of Sciences is the benchmark for positive student advocacy. 
+ 
+ 
+School Wise Promotor Count 
+ 
+ 
+ 
+The School-wise promoter count shows significant variation in student advocacy across the 
+university. The School of Engineering has the highest number of promoters (360), indicating 
+that students from this school are the most satisfied and most likely to recommend the university 
+to others. This suggests that the student experience, academic quality, or support services in 
+Engineering are performing relatively well. The School of Law (127 promoters) and the School 
+of Business/Management & Commerce (108 promoters) show moderate levels of student 
+advocacy, but their promoter counts are still considerably lower than Engineering, indicating 
+potential areas for improvement in enhancing student satisfaction. 
+On the other hand, the School of Education & Humanities (57 promoters) and the School of 
+Sciences (25 promoters) have the lowest promoter counts, suggesting limited student advocacy 
+in these schools. The very low number in Sciences may be influenced by a smaller student 
+population or lower survey participation, while the relatively low count in Education & Humanities 
+may reflect concerns related to academic experience, facilities, or student support. Overall, the 
+results highlight that Engineering is the primary contributor to positive student 
+recommendations, while other schools may need targeted efforts to improve the student 
+experience and increase promoter levels across the university. 
+ 
+Year 
+2026 
+2025 
+School of Education & 
+Humanities 
+57 
+89 
+School of Engineering 
+360 
+252 
+School of Law 
+127 
+115 
+School of Business 
+108 
+108 
+School of Sciences 
+25 
+36 
+ 
+Year-Wise Comparison of Promoter Counts Across Schools (2025–2026) 
+The year-wise comparison of promoter counts across schools highlights differences in student 
+advocacy between 2025 and 2026. The School of Engineering shows a substantial increase in 
+promoters, rising from around 250 in 2025 to about 360 in 2026, indicating a significant 
+improvement in student satisfaction and willingness to recommend the university. The School of 
+Law also demonstrates a moderate increase in promoters, suggesting a gradual improvement in 
+students’ perception of their academic experience. The School of Business/Management & 
+Commerce remains relatively stable with a slight rise, reflecting consistent levels of student 
+advocacy. 
+On the other hand, the School of Education & Humanities shows a noticeable decrease in 
+promoter count in 2026 compared to 2025, indicating a potential decline in student satisfaction or 
+engagement. Similarly, the School of Sciences records a small reduction in promoters, although 
+the overall numbers remain comparatively low. Overall, the comparison indicates that while some 
+schools—particularly Engineering—are improving in terms of student advocacy, others may need 
+to focus on enhancing the student experience to strengthen promoter levels in the future. 
+ 
+School Wise Detractor Count 
+ 
+ 
+ 
+The school-wise detractor count indicates varying levels of student dissatisfaction across different 
+schools within the university. The School of Engineering has the highest number of detractors 
+(636), suggesting that although it may have a large student base and a high number of promoters, 
+it also faces significant challenges in meeting student expectations. The School of Law records 
+the second-highest detractor count (250), followed by the School of Business with 191 detractors, 
+indicating moderate levels of dissatisfaction that may require improvements in academic support, 
+facilities, or student services. 
+The School of Education & Humanities shows a comparatively lower detractor count (107), while 
+the School of Sciences has the smallest number of detractors (14). The low number in Sciences 
+may reflect either a smaller student population or relatively better student satisfaction levels. 
+Overall, the distribution suggests that certain schools, particularly Engineering and Law, may 
+need to focus on addressing key student concerns to reduce dissatisfaction and improve the 
+overall student experience. 
+ 
+ 
+ 
+Year 
+2026 
+2025 
+School of Education & 
+Humanities 
+107 
+98 
+School of Engineering 636 
+604 
+School of Law 
+250 
+237 
+School of Business 
+191 
+225 
+School of Sciences 
+14 
+22 
+ 
+ 
+ 
+School Wise Passives 
+ 
+ 
+The chart shows that the School of Engineering has the highest passive count with 417, which is 
+significantly larger than all the other schools and accounts for the majority of the total passive 
+cases. In comparison, the School of Law (113), School of Business (100), and School of 
+Education & Humanities (91) have moderate and relatively similar passive counts. On the other 
+hand, the School of Sciences has the lowest passive count with only 14, indicating very minimal 
+passive cases. Overall, the data suggests that passive cases are heavily concentrated in the 
+School of Engineering, while the other schools contribute comparatively smaller proportions. 
+ 
+ 
+Year 
+2026 
+School of Education & Humanities 91 
+School of Engineering 
+417 
+School of Law 
+113 
+School of Business 
+100 
+School of Sciences 
+14 
+ 
+ 
+School Wise Thematic Analysis of the Student Comments 
+ 
+School of Business 
+ Where we failed:- 
+1. Parking Issues 
+Parking space, parking issue, car parking, parking management, security and parking 
+issues, parking problem is at its peak, lack of parking availability, parking facilities, no 
+parking space for students who come after 9, rush in parking area, takes almost 1 hour 
+to park the car, parking and placement, parking and washroom maintenance. 
+ 
+2. Placement and Internship Opportunities 
+No good placements, placement issue, placement and parking, only customer service 
+placements, sales marketing based companies, placements related to field not available, low 
+paying jobs, lack of internship opportunities, lack of industry visits, no renowned companies 
+coming for placements, placement opportunities need improvement. 
+ 
+3. Infrastructure and Facilities 
+Infrastructure issues, AC not working, switch boards not working, classroom 
+benches and chairs ugly or broken, nails coming out of benches, projectors 
+not working, computers in labs not working properly, old PC software, WiFi 
+issues, ERP issues, classroom layout dull, washrooms unpleasant and 
+unhygienic, missing handwash, classroom maintenance. 
+ 
+4. Academics, Faculty and Curriculum 
+Too much workload on students, classroom timings too early, improper notes, too 
+much slide content, syllabus not given timely, inexperienced faculty hired, teachers 
+leaving in middle of semester, only theoretical knowledge no skills, need more 
+practical exposure, industry ready curriculum improvement, practical exam 
+improvement. 
+ 
+5. Policies, Fees and Administration 
+Attendance issue (75% rule), re-examination fees, detention fees, expensive exam 
+forms, too many policies, management not supportive, poor communication with 
+students, decisions taken without student concerns, ERP and database access 
+issues, seating plan announced late. 
+ 
+6. Campus Environment and Student Behaviour 
+Bad environment, illiterate or undisciplined crowd, fights in campus, outside crowd 
+disrupting decorum, hooliganism in parking area, casteism, smoking, students 
+behaving like goons, discipline issues. 
+ 
+7. Student Life and Activities 
+Very less fests for students, lack of sports and activities, lack of interaction 
+opportunities, not enough events, lack of diversity in participation, international 
+students not accommodated properly. 
+Areas of Improvement Stated by School of Business 
+1. Parking Issues 
+Parking, parking space is not good, parking facilities, parking management, 
+parking problem, parking space, parking facilities and many more. 
+2. Placement and Career Support 
+Placement, placements, placement assistance, placements and time table. 
+3. Infrastructure and Facilities 
+Benches nd classroom, classrooms and benches, classroom and benches lift, 
+infrastructure, infrastructure facilities like table n chair, broken chairs, charging 
+adapters don’t work in classes, AC problem sometimes, cafeteria area, cafeteria, 
+water cooler, accessibility. 
+4. Cleanliness and Washroom Facilities 
+Washrooms, sports and washroom, washrooms to be clean and should have proper 
+storage of soap, washroom’s odor and interior. 
+5. Academics, Teaching and Practical Exposure 
+Morning lecture timing, timings of morning, more focus on practical and soft skills that ask 
+in company, very less industrial visits and practical knowledge, make the lectures more 
+engaging, industry visits for BBA students, skill based knowledge should focused more, 
+some teachers teaching is not good, quality of learning. 
+6. Policies, Attendance and Administration 
+Attendance policy, attendance criteria, leniency in attendance maybe rest is good, 
+policies, ERP system and coordination with teachers coming from different 
+departments, most of the things they tell us the last moment, fee structure may be 
+reviewed. 
+ 
+7. Communication, Guidance and Management 
+Improvement in communication skills and better time management, management can be 
+done more better department wise, more guidance and help, regular guidance to PhD 
+scholar, providing draft synopsis and thesis, guide should give proper guidance sessions 
+to their scholars, research related guidance and tools access, resources for research like 
+software for data analysis, providing access to open paid paper without visiting college 
+campus. 
+ 
+8. Student Engagement, Activities and Campus Life 
+Fest, sports, campus activities, promoting students into more curricular activities, organising some 
+activities in classroom which will make learning more fun, more student oriented less school like 
+and more independent western university style. 
+Things you like about MRU 
+ 
+1. Faculty and Teaching 
+Good teaching, teaching faculty is very co-operative, faculty assigns extra classes for 
+doubt clarification, the faculty is cooperative, friendly faculty members, faculty support, 
+teacher and other staff are very helpful and guide properly, good faculty, great faculty and 
+focus on learning, excellent faculty, experienced faculty, polite faculty, very supportive 
+faculty members, best guides, Dr. S.k. roy has been a great mentor to me, the way of 
+teaching faculty support and management. 
+2. Infrastructure and Campus Facilities 
+Infrastructure, infrastructure and education, excellent faculty and infrastructure, modern 
+infrastructure, good infrastructure, campus looks, broader campus, because of its larger 
+area, greenery, library which has all the necessary books, sports section in the campus. 
+3. Learning Environment and Culture 
+Good environment, friendly environment, culture, decoram – faculty, environment, 
+family, excellent environment, psychological safety, supportive academic 
+environment. 
+4. Practical Learning and Industry Exposure 
+Provides more practical exposure of life rather than only classrooms, helping students 
+gain real-world experience alongside academics, practical learning approach, industry 
+exposure, hands-on projects, internships, skill-based training, helps students gain real 
+world skills alongside academic knowledge, focus on innovation, research and personality 
+development. 
+5. Academics and Quality of Education 
+For its studies, better quality of study, good studies, good knowledge, academic support, 
+flexible and good standard, teaching skills and educational knowledge, focus on learning. 
+6. Reputation and Opportunities 
+It’s reputation, great exposure, opportunities and availability of all the resources, 
+leadership is fantastic, holistic development. 
+7. Overall Positive Perception 
+Everything, everything is perfect, awesome, amazing, best, good, all good, better university. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+School of Education & Humanities 
+ 
+Where we failed:- 
+1. Infrastructure and Facilities 
+Infrastructure, infrastructure can be more enhanced, infrastructure and management, 
+classroom infrastructure, classroom, resources, water cooler placement, water cooler, 
+Wi-Fi, water facilities, no clean drinking water, cold water issue, library issue, lack of 
+teaching facilities, proper equipments like exhaust fan and extinguisher in lab not 
+available. 
+2. Canteen and Food Facilities 
+Nearest canteen is red brick and food is below average, canteen improve, high price of 
+food, emergency items not available. 
+3. Sports and Campus Activities 
+Sports isn’t there, sports activities, too many events, events get frequently 
+cancelled. 
+4. Faculty and Teaching Issues 
+Some teachers are not cooperative, faculty treat pre-serving educators on their own 
+moods, mentor from biological background teaching mathematics pedagogy, faculties are 
+not good, teachers pressurise students for scoring good, complaints about chemistry 
+teacher not resolved, guides are not encouraging and supportive, lack of cooperation 
+among teachers. 
+5. Academic Structure and Curriculum 
+Programme feels very rushed, syllabus completion approach like CBSE schools, very 
+less practical courses, need more focus on professional communication and 
+development, need options to choose courses like gender / human rights / general laws, 
+more focus on lesson planning and micro-teaching, confusion between IB and national 
+curriculum. 
+6. Internship and Placement Opportunities 
+Very less internship opportunities, they don’t provide internship, lack of internship support, 
+no tie up with schools for internship placement. 
+7. Policies, Attendance and Fees 
+Attendance increased from 75% to 80% to 90%, attendance criteria is very bad, 
+strictness regarding paper publication, re-examination and detained fee increased, 
+fee is very high for online course, frequent change in policies. 
+8. Administration, Coordination and Communication 
+Management, coordination issues, no coordination within department, systems 
+and communications, need more open and timely communication, repeated 
+contact required to resolve issues, lack of consistent planning and timely 
+execution. 
+9. Campus Environment and Discipline 
+Environment not inspiring, no friendly environment, discipline issues with students, 
+zero civic sense, security issue. 
+Areas of Improvement 
+ 
+1. Infrastructure and Campus Facilities 
+Infrastructure, infrastructure of the classroom, infrastructure could be improved, campus facilities, 
+classroom benches are not upto the mark, ramp area safety issue, rooms for the society activities, 
+lab equipment like fire extinguisher and AC not working, projectors, lab, campus facilities 
+improvement. 
+2. WiFi and Digital Facilities 
+Wifi network, wifi problem, wifi connection, WiFi and trips and water cooler, Wi-Fi and water 
+purifier facility, central level wifi, digital facilities improvement, adopting new technologies, ERP 
+issues, difference in teachers and students ERP builds confusion. 
+3. Washroom, Sanitation and Hygiene 
+Washrooms, better washrooms, washroom cleaning, sanitation facilities, toilet and classroom 
+cleaning should be taken care of, sanitary napkin machines, paid pad dispensers in women’s 
+washroom, water purifier facility. 
+4. Canteen and Student Sitting Spaces 
+Canteens (red brick food not good), free sitting areas for students during free time. 
+5. Events, Societies and Student Activities 
+Events and programs should be organized properly, events get cancelled or postponed, 
+participation should be free, society leader keep changing and everyone should get chance to 
+become leader. 
+6. Academics, Curriculum and Learning Approach 
+More interactive sessions, more practical and innovative approaches to teaching, curriculum pace 
+too fast, assignment structure complex, students unable to keep up with curriculum pace affecting 
+mental and physical health, improvement in practical learning, academic counselling needed. 
+7. Placements and Internship Opportunities 
+Better placement opportunities, grant very good internship and job opportunities, help weaker 
+students crack interviews, placement support improvement. 
+8. Administration, Communication and Coordination 
+Information sharing on time, coordination issues, improve communication, administrative 
+efficiency, responding to messages in official groups, coordination regarding schedules and 
+timings, reduce internal approval time for submission process, make more processes online. 
+9. Accessibility and Inclusivity 
+Infrastructure should be inclusive and easy to reach for disabled or differently abled students, 
+facilities for overseas students in online classes (recordings, flexible timing). 
+10. Policies, Fees and Guidelines 
+Fees concerns, PhD guidelines for paper publication, more support in publication, need more 
+software access in library for PhD work, improve journals list. 
+11. Parking and Security 
+Parking area congestion in morning and afternoon, security issues. 
+12. Environment and Student Well-Being 
+Environment and crowd, need supportive academic environment, consider mental well-being of 
+students. 
+ 
+What you Like about MRU? 
+ 
+1. Faculty Support and Teaching 
+Supportive Teacher’s, management and faculty, the faculty nature and knowledge, supportive 
+teaching environment, the faculties, faculty, faculty and the way teachers support students, faculty 
+support, supportive faculties, good study and cooperative teacher, qualified and supportive 
+teachers guide students academically and professionally, experienced and knowledgeable 
+faculty, brilliant faculty members who provide adequate guidance and support, because of 
+experienced faculty. 
+2. Infrastructure and Facilities 
+Facilities, good facility & good atmosphere, all facility, infrastructure, infrastructure and facilities, 
+modern infrastructure of the university, infrastructure classroom faculty etc., campus 
+infrastructure, availability of resources. 
+3. Environment and Campus Culture 
+MRU is a very friendly and stress free place, environment, campus and to explore diversity, good 
+environment and best study, friendly support environment and faculty, positive learning 
+environment, environment and the whole system is neat and organized. 
+4. Academics, Curriculum and Learning 
+Curriculum, academics and co curricular activities, education and exposure to multiple aspects 
+developing the child holistically, practical teaching skills along with theory, innovation and 
+industry-relevant curriculum, real life exposure to students, skill based courses conducted by 
+them. 
+5. Opportunities, Research and Exposure 
+Exceptional opportunities for research, research opportunities, great opportunities, hackathons, 
+exposure to multiple aspects, opportunities for students. 
+6. Campus Life and Activities 
+Events that makes learning enjoyable, friends, co-curricular activities. 
+7. Institutional Reputation and Recognition 
+NAAC A grade university and international recognition. 
+8. Library and Academic Support 
+Chief librarian support and quick plagiarism report service. 
+9. Overall Positive Perception 
+Everything is good, everything is pretty good 
+ 
+ 
+School of Engineering 
+Where we Failed?? 
+1. Attendance Policy (Most Frequent Concern) 
+Attendance should not be the issue for students who want to explore, attendance policy is too 
+strict, attendance criteria is exceptionally high, aggressive attendance policy, attendance restricts 
+participation in competitions and internships, 75% attendance difficult for students traveling long 
+distance, 90% mandatory attendance very hard to cope, attendance marking issues, attendance 
+pressure affecting academics and personal growth. 
+2. Timetable, Class Timings and Academic Workload 
+Timetable management, hectic schedule, classes from 8:10 AM to 4:00 PM very long, early 
+morning classes difficult for students travelling far, timetable changed frequently, too many 
+assignments and academic pressure, no time for self-study, projects or skill development. 
+3. Infrastructure and Facilities 
+Poor infrastructure in labs and classrooms, computer labs with non-working systems, 
+broken desks and chairs, fans not working, lifts not working, lack of sockets and charging 
+points, classrooms without AC, water coolers and washrooms not maintained, poor 
+cleanliness, infrastructure not equal compared to MRIIRS. 
+4. Lab Facilities and Practical Learning 
+Lab computers not working, labs conducted in classrooms, outdated lab 
+equipment, poor coding infrastructure, lack of AI/ML labs, no cybersecurity 
+advanced labs, lack of practical learning, outdated syllabus, need more industry-
+based tools and real-world projects. 
+5. Wi-Fi and Technical Infrastructure 
+Poor Wi-Fi connectivity across campus, slow internet affecting study and projects, ERP system 
+errors, student portal sometimes inaccessible, unstable network during hackathons or classes. 
+6. Management and Administrative Issues 
+Poor management of timetable and events, slow processing of student issues, delayed 
+communication, unclear instructions, lack of support from administration, favoritism and 
+bias perceived, inconsistent rules across departments. 
+7. Events, Campus Life and Student Activities 
+Lack of fests, events cancelled or postponed, no sports events or cultural activities, 
+campus life feels boring, lack of extracurricular engagement, no festival 
+celebrations, lack of encouragement for hackathons and competitions. 
+8. Placements and Career Support 
+Need better placement opportunities, more companies for different 
+branches, lack of placement preparation support, need mock 
+interviews, coding practice and internship guidance. 
+9. Faculty Behaviour and Teaching Quality 
+Some teachers rude or uninterested in teaching, teaching mainly through PPT reading, 
+lack of interaction with students, poor mentoring, some faculty not encouraging or 
+supportive. 
+10. Campus Facilities and Student Services 
+Parking problems and traffic congestion, hostel issues, expensive canteen food, 
+lack of seating areas or relaxation spaces, insufficient sports facilities, lack of gym 
+equipment. 
+11. Safety, Security and Campus Discipline 
+Safety concerns in campus and parking areas, bullying incidents, fights among students, 
+need stronger security measures and discipline. 
+12. Library and Academic Resources 
+Old editions of books in library, limited access to resources, restricted computer access 
+in some libraries, lack of research infrastructure and journals for PhD students. 
+13. Communication and Transparency 
+Information provided at last minute, lack of transparency in rules, unclear academic 
+communication, poor interaction between faculty and students. 
+14. Student Environment and Crowd Quality 
+Crowd quality issues, aggressive student behaviour, lack of discipline among some groups, toxic 
+campus environment. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+DEPARTMENT WISE NPS 
+2026 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+School of Engineering Department 
+Wise NPS  
+The School of Engineering (SOE) comprises multiple departments that contribute 
+to the overall academic and technical learning environment of the institution. The 
+key departments included under SOE are Computer Science & Technology (CST), 
+Mechanical Engineering (ME), Electronics and Communication Engineering 
+(ECE), and Robotics & AI. Each department focuses on specialized technical 
+education, research, and skill development in its respective field. Together, these 
+departments play an important role in strengthening engineering education and 
+innovation within the university. 
+ 
+ 
+ 
+ 
+Detractor
+s 
+Detrac
+tor % 
+Promo
+ter 
+Promo
+ter % 
+Passiv
+es 
+Total 
+Respondents 
+NPS 
+SCORE 
+CST 
+539 
+49.313
+82 
+234 
+21.408
+97 
+320 
+1093 
+-27.90 
+ME 
+31 
+35.632
+18 
+30 
+34.482
+76 
+26 
+87 
+-1.15 
+ECE 
+27 
+25.961
+54 
+45 
+43.269
+23 
+32 
+104 
+17.31 
+ROBOTIC
+S & AI 
+30 
+36.144
+58 
+26 
+31.325
+3 
+27 
+83 
+-4.82 
+ 
+ 
+The chart shows the Department-wise NPS for 2026, highlighting clear differences in 
+student satisfaction across departments. The ECE department has the highest NPS 
+(17.31), making it the only department with a positive score, which indicates relatively 
+higher student satisfaction and likelihood of recommendation. In contrast, the CST 
+department records the lowest NPS (-27.90), suggesting significant dissatisfaction 
+among students and the need for improvement. The ME department has a slightly 
+negative NPS (-1.15), indicating that student perception is almost neutral but still slightly 
+unfavorable. Similarly, the Robotics department has an NPS of -4.82, reflecting 
+moderate dissatisfaction. Overall, the results suggest that ECE is performing well in 
+terms of student experience, while CST requires the most attention, with ME and 
+Robotics needing moderate improvements to enhance student satisfaction. 
+ 
+ 
+2026 
+2025 
+CST 
+-27.90 
+-35.06 
+ME 
+-1.15 
+43.64 
+ECE 
+17.31 
+-2.47 
+ROBOTIC
+S 
+-4.82 
+U 
+ 
+ 
+ 
+ 
+ 
+The chart compares the Net Promoter Score (NPS) across departments for 2025 and 2026, 
+showing mixed trends. The CST department shows improvement, with NPS increasing 
+from -35.06 in 2025 to -27.90 in 2026, although it remains negative. The ME department 
+experienced a sharp decline, dropping from a very high positive score of 43.64 in 2025 to 
+-1.15 in 2026, indicating a significant drop in satisfaction. In contrast, the ECE department 
+improved notably, moving from -2.47 in 2025 to a positive 17.31 in 2026, suggesting better 
+student perception. The Robotics department recorded a negative score of -4.82 in 2026, 
+indicating slight dissatisfaction. Overall, the results show major improvement in ECE, 
+moderate improvement in CST, a significant decline in ME, and continued negative 
+perception in Robotics, highlighting areas where attention and improvements may be 
+required. 
+ 
+ 
+ 
+ 
+ 
+ 
+SERVICES NPS 
+ANALYSIS 
+2026 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+SERVICES NPS ANALYSIS 
+2026 
+ 
+ 
+PRO
+MOT
+OR 
+PRO
+MOT
+OR% 
+DET
+RAC
+TOR 
+DETR
+ACTO
+R% 
+PA
+SS
+IV
+E 
+PA
+SS
+IV
+E 
+% 
+TOTAL 
+RESP
+ONDE
+NT 
+NPS 
+ 
+LIBRARY 
+637 
+24.42 
+1272 
+48.77 
+69
+9 
+26.
+80 
+2608 
+-24.35 
+ 
+ACADEMIC 
+SUPPORT 
+SERVICES 
+Laboratories 
+and learning 
+facilities 
+679 
+26.04 
+1257 
+48.20 
+67
+2 
+25.
+77 
+2608 
+-22.16 
+ 
+Curriculum & 
+Teaching 
+Methods 
+747 
+28.64 
+844 
+32.36 
+10
+17 
+39.
+00 
+2608 
+-3.72 
+ 
+Campus life, 
+including clubs 
+activities, sports 
+754 
+28.91 
+1078 
+41.33 
+77
+6 
+29.
+75 
+2608 
+-12.42 
+ 
+Personal & 
+Emotional Well 
+Being 
+651 
+24.96 
+1189 
+45.59 
+76
+8 
+29.
+45 
+2608 
+-20.63 
+ 
+Digital 
+Platforms,Stude
+nt Portal -
+ERP,Wi-Fi, 
+574 
+22.01 
+1459 
+55.94 
+57
+5 
+22.
+05 
+2608 
+-33.93 
+ 
+Examination 
+799 
+30.64 
+899 
+34.47 
+91
+0 
+34.
+89 
+2608 
+-3.83 
+ 
+Campus 
+Facilities:Transp
+ort,hostel,cafeter
+ia 
+702 
+26.92 
+1061 
+40.68 
+84
+5 
+32.
+40 
+2608 
+-13.77 
+ 
+University 
+Reputation 
+Branding 
+684 
+26.23 
+1168 
+44.79 
+75
+6 
+28.
+99 
+2608 
+-18.56 
+ 
+Registrar 
+Academic 
+offices 
+737 
+28.26 
+1041 
+39.92 
+83
+0 
+31.
+83 
+2608 
+-11.66 
+ 
+Placement & 
+Higher Studies 
+Preperation  
+662 
+25.38 
+1206 
+46.24 
+74
+0 
+28.
+37 
+2608 
+-20.86 
+ 
+CRC 
+658 
+25.23 
+1238 
+47.47 
+71
+2 
+27.
+30 
+2608 
+-22.24 
+ 
+Industry 
+Interface 
+,Knowledge 
+Partners 
+649 
+24.88 
+1263 
+48.43 
+69
+6 
+26.
+69 
+2608 
+-23.54 
+ 
+International 
+Collaboration  
+628 
+24.08 
+1125 
+43.14 
+85
+5 
+32.
+78 
+2608 
+-19.06 
+ 
+IIC 
+ENTREPRENE
+URSHIP 
+660 
+25.31 
+1054 
+40.41 
+89
+4 
+34.
+28 
+2608 
+-15.11 
+ 
+Mentorship 
+848 
+32.52 
+1040 
+39.88 
+72
+0 
+27.
+61 
+2608 
+-7.36 
+ 
+ 
+ 
+The chart shows the Net Promoter Score (NPS) for various university services, and all services 
+have negative NPS values, indicating overall dissatisfaction among respondents. The lowest NPS 
+is for Digital Platforms, Student Portal, and ERP Wi-Fi (-33.93), suggesting this area requires the 
+most urgent improvement. Other services with very low scores include the Library (-24.35), 
+Industry Interface and Knowledge Partners (-23.54), CRC (-22.24), and Laboratories and 
+Learning (-22.16), indicating dissatisfaction with infrastructure, industry interaction, and support 
+services. Moderate negative scores are seen in Personal & Emotional Well Being (-20.63), 
+Placement & Higher Studies Preparation (-20.86), International Collaboration (-19.06), and 
+University Reputation/Branding (-18.56). Comparatively, the least negative scores are in 
+Curriculum & Teaching Methods (-3.72), Examination (-3.83), and Mentorship (-7.36), suggesting 
+these areas are performing relatively better but still need improvement. Overall, the results 
+highlight a need for significant improvements, especially in digital infrastructure, campus facilities, 
+and industry engagement services. 
+ 
+ 
+ 
+LIBRARY  
+ 
+ 
+LIBRARY NPS ACROSS SCHOOLS 
+ 
+PROM
+OTOR 
+PROMO
+TOR% 
+DETRA
+CTOR 
+DETRAC
+TOR% 
+PAS
+SIVE 
+PASSI
+VE % 
+TOTAL 
+RESPO
+NDENT 
+NPS 
+School 
+of 
+Education 
+& 
+Humanities 
+46 
+18.11 
+125 
+49.21 
+83 
+32.68 
+254 
+-31.10 
+School 
+of 
+Engineering 
+352 
+24.91 
+677 
+47.91 
+384 
+27.18 
+1413 
+-23.00 
+School of Law 115 
+23.47 
+274 
+55.92 
+101 
+20.61 
+490 
+-32.45 
+School 
+of 
+Business 
+108 
+27.14 
+181 
+45.48 
+109 
+27.39 
+398 
+-18.34 
+School 
+of 
+Sciences 
+16 
+30.19 
+15 
+28.30 
+22 
+41.51 
+53 
+1.89 
+ 
+ 
+ACADEMIC SUPPORT SERVICES 
+ 
+academic support services (laboratories and learning 
+ 
+PROM
+OTOR 
+PROM
+OTOR
+% 
+DETRA
+CTOR 
+DETRA
+CTOR% 
+PAS
+SIVE 
+PAS
+SIVE 
+% 
+TOTAL 
+RESPO
+NDENT 
+NPS 
+School of 
+Educatio
+n 
+& 
+Humaniti
+es 
+52 
+20.47 
+116 
+45.67 
+86 
+33.8
+6 
+254 
+-25.20 
+School of 
+Engineer
+ing 
+366 
+25.90 
+665 
+47.06 
+382 
+27.0
+3 
+1413 
+-21.16 
+School of 
+Law 
+125 
+25.51 
+269 
+54.90 
+96 
+19.5
+9 
+490 
+-29.39 
+School of 
+Business 
+113 
+28.39 
+194 
+48.74 
+91 
+22.8
+6 
+398 
+-20.35 
+School of 
+Sciences 
+23 
+43.40 
+13 
+24.53 
+17 
+32.0
+8 
+53 
+18.87 
+ 
+The analysis of academic support services across different schools indicates that 
+student satisfaction varies significantly. The School of Sciences is the only school 
+with a positive score (+18.87), suggesting that students perceive the academic 
+support services there to be effective and helpful. In contrast, the School of Law 
+shows the lowest score (-29.39), indicating the highest level of dissatisfaction 
+among students regarding academic support. Similarly, the School of Education 
+& Humanities (-25.20), School of Engineering (-21.16), and School of 
+Business (-20.35) also reflect negative perceptions, suggesting that students in 
+these schools may feel that academic guidance, mentoring, or support services 
+are insufficient or not easily accessible. Overall, the results highlight the need for 
+universities to strengthen academic support mechanisms in most schools, while 
+also examining and potentially replicating the effective practices implemented 
+within the School of Sciences. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+CURRICULUM TEACHING PEADAGOGIES 
+ 
+ 
+Curriculum & Teaching Pedagogies 
+ 
+PROMO
+TOR 
+PROMOT
+OR% 
+DETRAC
+TOR 
+DETRACT
+OR% 
+PASS
+IVE 
+PASSI
+VE % 
+TOTAL 
+RESPON
+DENT 
+NPS 
+School of 
+Education 
+& 
+Humanitie
+s 
+70 
+27.56 
+73 
+28.74 
+111 
+43.70 
+254 
+-1.18 
+School of 
+Engineeri
+ng 
+368 
+26.04 
+484 
+34.25 
+561 
+39.70 
+1413 
+-8.21 
+School of 
+Law 
+154 
+31.43 
+162 
+33.06 
+174 
+35.51 
+490 
+-1.63 
+School of 
+Business 
+134 
+33.67 
+117 
+29.40 
+147 
+36.93 
+398 
+4.27 
+School of 
+Sciences 
+21 
+39.62 
+8 
+15.09 
+24 
+45.28 
+53 
+24.53 
+ 
+The analysis of Curriculum and Teaching–Learning NPS across schools shows a mixed 
+perception among students. The School of Sciences records the highest and strongly positive 
+score (+24.53), indicating that students are highly satisfied with the quality of curriculum design, 
+teaching methods, and learning experience in this school. The School of Business also shows 
+a positive score (+4.27), suggesting moderate satisfaction with the teaching and curriculum 
+structure. However, the School of Education & Humanities (-1.18) and School of Law (-1.63) 
+show slightly negative scores, indicating that students perceive certain gaps in curriculum 
+relevance, teaching effectiveness, or learning support. The School of Engineering (-8.21) 
+records the lowest score among the schools, highlighting comparatively higher dissatisfaction with 
+curriculum delivery or teaching-learning practices. Overall, the findings suggest that while some 
+schools demonstrate strong teaching-learning experiences, others may need improvements in 
+curriculum design, teaching methodologies, and student engagement to enhance the overall 
+academic experience. 
+ 
+ 
+ 
+ 
+CAMPUS LIFE 
+ 
+CAMPUS LIFE Including clubs, activities, sports, and peer 
+interactions, 
+ 
+PROMO
+TOR 
+PROMOT
+OR% 
+DETRAC
+TOR 
+DETRACT
+OR% 
+PASS
+IVE 
+PASSI
+VE % 
+TOTAL 
+RESPON
+DENT 
+NPS 
+School of 
+Educatio
+n 
+& 
+Humaniti
+es 
+73 
+28.74 
+89 
+35.04 
+92 
+36.22 
+254 
+-6.30 
+School of 
+Engineeri
+ng 
+398 
+28.17 
+589 
+41.68 
+426 
+30.15 
+1413 
+-13.52 
+School of 
+Law 
+133 
+27.14 
+226 
+46.12 
+131 
+26.73 
+490 
+-18.98 
+School of 
+Business 
+132 
+33.17 
+159 
+39.95 
+107 
+26.88 
+398 
+-6.78 
+School of 
+Sciences 
+18 
+33.96 
+15 
+28.30 
+20 
+37.74 
+53 
+5.66 
+ 
+ 
+ 
+ 
+The analysis of Campus Life (Clubs, Sports, and Events) NPS across schools indicates 
+varied student perceptions regarding engagement opportunities beyond academics. The School 
+of Sciences records the only positive score (+5.66), suggesting that students from this school 
+are relatively satisfied with the availability and participation in campus activities such as clubs, 
+sports, and events. In contrast, the School of Law (-18.98) reports the lowest score, indicating 
+that students may feel limited opportunities or lower engagement in extracurricular activities. The 
+School of Engineering (-13.52) also shows a notable level of dissatisfaction, suggesting a need 
+for more inclusive or accessible campus life initiatives. Meanwhile, the School of Business (-
+6.78) and the School of Education & Humanities (-6.30) show moderately negative perceptions, 
+indicating that while activities may exist, they may not fully meet student expectations. Overall, 
+the findings highlight the importance of strengthening campus engagement initiatives, promoting 
+participation across schools, and ensuring equal access to clubs, sports, and university events to 
+enhance the overall student experience. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+PERSONAL WELL BEING 
+ 
+Personal Well Being  
+ 
+PROMO
+TOR 
+PROMO
+TOR% 
+DETRA
+CTOR 
+DETRAC
+TOR% 
+PAS
+SIVE 
+PASSI
+VE % 
+TOTAL 
+RESPON
+DENT 
+NPS 
+School 
+of 
+Education 
+& 
+Humanities 
+56 
+22.05 
+108 
+42.52 
+90 
+35.43 
+254 
+-20.47 
+School 
+of 
+Engineerin
+g 
+339 
+23.99 
+654 
+46.28 
+420 
+29.72 
+1413 
+-22.29 
+School 
+of 
+Law 
+122 
+24.90 
+246 
+50.20 
+122 
+24.90 
+490 
+-25.31 
+School 
+of 
+Business 
+118 
+29.65 
+167 
+41.96 
+113 
+28.39 
+398 
+-12.31 
+School 
+of 
+Sciences 
+16 
+30.19 
+14 
+26.42 
+23 
+43.40 
+53 
+3.77 
+ 
+ 
+ 
+The analysis of Personal Well-Being NPS across schools indicates that students’ perceptions 
+of their well-being vary considerably across different schools. The School of Sciences is the only 
+school with a positive score (+3.77), suggesting that students there feel comparatively better 
+supported in terms of personal well-being, balance, and overall student experience. In contrast, 
+the School of Law (-25.31) reports the lowest score, indicating the highest level of dissatisfaction 
+and possible concerns related to stress, workload, or lack of adequate well-being support. 
+Similarly, the School of Engineering (-22.29) and School of Education & Humanities (-20.47) 
+also show significantly negative scores, reflecting that many students in these schools may be 
+experiencing challenges related to personal well-being and support systems. The School of 
+Business (-12.31), while still negative, performs relatively better than most other schools except 
+Sciences. Overall, the results highlight the need for universities to strengthen student well-being 
+initiatives, counseling support, and stress management programs across most schools, while also 
+examining the positive practices contributing to better well-being perceptions within the School of 
+Sciences. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Wi-Fi Digital Platform 
+ 
+Wi-Fi Digital Platform,ERP 
+ 
+PROM
+OTOR 
+PROMOT
+OR% 
+DETRA
+CTOR 
+DETRAC
+TOR% 
+PAS
+SIVE 
+PASSI
+VE % 
+TOTAL 
+RESPON
+DENT 
+NPS 
+School 
+of 
+Education & 
+Humanities 
+44 
+17.32 
+134 
+52.76 
+76 
+29.92 
+254 
+-35.43 
+School 
+of 
+Engineering 
+293 
+20.74 
+805 
+56.97 
+315 
+22.29 
+1413 
+-36.23 
+School 
+of 
+Law 
+111 
+22.65 
+281 
+57.35 
+98 
+20.00 
+490 
+-34.69 
+School 
+of 
+Business 
+107 
+26.88 
+221 
+55.53 
+70 
+17.59 
+398 
+-28.64 
+School 
+of 
+Sciences 
+19 
+35.85 
+18 
+33.96 
+16 
+30.19 
+53 
+1.89 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+The Digital Platforms/ERP/Wi-Fi NPS across schools indicates significant dissatisfaction 
+among most schools, highlighting major concerns related to digital infrastructure and 
+connectivity. The School of Engineering (-36.23) records the lowest NPS, followed closely by 
+the School of Education & Humanities (-35.43) and the School of Law (-34.69), suggesting 
+that students in these schools face considerable challenges with Wi-Fi access, ERP systems, or 
+digital platforms used for academic activities. The School of Business (-28.64) shows slightly 
+better but still strongly negative feedback, indicating that digital services remain a concern there 
+as well. In contrast, the School of Sciences (1.89) is the only school with a positive NPS, 
+suggesting relatively satisfactory digital infrastructure and platform usability for students. Overall, 
+the results reveal a clear gap in digital service experience across schools, with most areas 
+requiring improvements in connectivity, platform reliability, and system accessibility to enhance 
+the overall academic experience. 
+ 
+ 
+Campus Facilities -Transport,Medical,Hostel,Cafeteria 
+ 
+PROMO
+TOR 
+PROMOT
+OR% 
+DETRAC
+TOR 
+DETRACT
+OR% 
+PASS
+IVE 
+PASSI
+VE % 
+TOTAL 
+RESPON
+DENT 
+NPS 
+School of 
+Educatio
+n 
+& 
+Humaniti
+es 
+62 
+24.41 
+89 
+35.04 
+103 
+40.55 
+254 
+-10.63 
+School of 
+Engineer
+ing 
+358 
+25.34 
+597 
+42.25 
+458 
+32.41 
+1413 
+-16.91 
+School of 
+Law 
+134 
+27.35 
+219 
+44.69 
+137 
+27.96 
+490 
+-17.35 
+School of 
+Business 
+125 
+31.41 
+144 
+36.18 
+129 
+32.41 
+398 
+-4.77 
+School of 
+Sciences 
+23 
+43.40 
+12 
+22.64 
+18 
+33.96 
+53 
+20.75 
+ 
+ 
+ 
+Registrar Office’ 
+ 
+Registrar Office & Administrative Services 
+ 
+PROMO
+TOR 
+PROMOT
+OR% 
+DETRAC
+TOR 
+DETRACT
+OR% 
+PASS
+IVE 
+PASSI
+VE % 
+TOTAL 
+RESPON
+DENT 
+NPS 
+School of 
+Educatio
+n 
+& 
+Humaniti
+es 
+65 
+25.59 
+84 
+33.07 
+105 
+41.34 
+254 
+-7.48 
+School of 
+Engineer
+ing 
+371 
+26.26 
+569 
+40.27 
+473 
+33.47 
+1413 
+-14.01 
+School of 
+Law 
+140 
+28.57 
+229 
+46.73 
+121 
+24.69 
+490 
+-18.16 
+School of 
+Business 
+138 
+34.67 
+151 
+37.94 
+109 
+27.39 
+398 
+-3.27 
+School of 
+Sciences 
+23 
+43.40 
+8 
+15.09 
+22 
+41.51 
+53 
+28.30 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+CDC 
+ 
+ 
+ 
+ 
+CRC 
+ 
+ 
+Corporate Recource Centre 
+ 
+PROMO
+TOR 
+PROMOT
+OR% 
+DETRAC
+TOR 
+DETRACT
+OR% 
+PASS
+IVE 
+PASSI
+VE % 
+TOTAL 
+RESPON
+DENT 
+NPS 
+School of 
+Educatio
+n 
+& 
+Humaniti
+es 
+44 
+17.32 
+107 
+42.13 
+103 
+40.55 
+254 
+-24.80 
+School of 
+Engineer
+ing 
+369 
+26.11 
+651 
+46.07 
+393 
+27.81 
+1413 
+-19.96 
+School of 
+Law 
+120 
+24.49 
+258 
+52.65 
+112 
+22.86 
+490 
+-28.16 
+School of 
+Business 
+108 
+27.14 
+202 
+50.75 
+88 
+22.11 
+398 
+-23.62 
+School of 
+Sciences 
+17 
+32.08 
+20 
+37.74 
+16 
+30.19 
+53 
+-5.66 
+ 
+ 
+INDUSTRY INTERFACE 
+ 
+ 
+Industry Interface Knowledge Partners 
+ 
+PROMO
+TOR 
+PROMOT
+OR% 
+DETRAC
+TOR 
+DETRACT
+OR% 
+PASS
+IVE 
+PASSI
+VE % 
+TOTAL 
+RESPON
+DENT 
+NPS 
+School of 
+Educatio
+n 
+& 
+Humaniti
+es 
+52 
+20.47 
+118 
+46.46 
+84 
+33.07 
+254 
+-25.98 
+School of 
+Engineer
+ing 
+346 
+24.49 
+675 
+47.77 
+392 
+27.74 
+1413 
+-23.28 
+School of 
+Law 
+126 
+25.71 
+260 
+53.06 
+104 
+21.22 
+490 
+-27.35 
+School of 
+Business 
+106 
+26.63 
+193 
+48.49 
+99 
+24.87 
+398 
+-21.86 
+School of 
+Sciences 
+19 
+35.85 
+17 
+32.08 
+17 
+32.08 
+53 
+3.77 
+ 
+ 
+INTERNATIONAL COLLOBORATION 
+ 
+ 
+International Collaboration  
+ 
+PROMO
+TOR 
+PROMOT
+OR% 
+DETRAC
+TOR 
+DETRACT
+OR% 
+PASS
+IVE 
+PASSI
+VE % 
+TOTAL 
+RESPON
+DENT 
+NPS 
+School of 
+Educatio
+n 
+& 
+Humaniti
+es 
+49 
+19.29 
+104 
+40.94 
+101 
+39.76 
+254 
+-21.65 
+School of 
+Engineer
+ing 
+333 
+23.57 
+607 
+42.96 
+473 
+33.47 
+1413 
+-19.39 
+School of 
+Law 
+117 
+23.88 
+229 
+46.73 
+144 
+29.39 
+490 
+-22.86 
+School of 
+Business 
+112 
+28.14 
+172 
+43.22 
+114 
+28.64 
+398 
+-15.08 
+School of 
+Sciences 
+17 
+32.08 
+13 
+24.53 
+23 
+43.40 
+53 
+7.55 
+ 
+ 
+ 
+EXAMINATION 
+ 
+ 
+Examination  
+ 
+PROMO
+TOR 
+PROMOT
+OR% 
+DETRAC
+TOR 
+DETRACT
+OR% 
+PASSI
+VE 
+PASSI
+VE % 
+TOTAL 
+RESPOND
+ENT 
+NPS 
+School of 
+Educatio
+n 
+& 
+Humaniti
+es 
+70 
+27.56 
+81 
+31.89 
+103 
+40.55 
+254 
+-4.33 
+School of 
+Engineeri
+ng 
+414 
+29.30 
+488 
+34.54 
+511 
+36.16 
+1413 
+-5.24 
+School of 
+Law 
+157 
+32.04 
+184 
+37.55 
+149 
+30.41 
+490 
+-5.51 
+School of 
+Business 
+137 
+34.42 
+141 
+35.43 
+120 
+30.15 
+398 
+-1.01 
+School of 
+Sciences 
+21 
+39.62 
+5 
+9.43 
+27 
+50.94 
+53 
+30.19 
+ 
+ 
+ 
+University Reputation & Branding 
+ 
+PROMO
+TOR 
+PROMOT
+OR% 
+DETRAC
+TOR 
+DETRACT
+OR% 
+PASS
+IVE 
+PASS
+IVE % 
+TOTAL 
+RESPON
+DENT 
+NPS 
+School 
+of 
+Educati
+on 
+& 
+Humanit
+ies 
+62 
+24.41 
+82 
+32.28 
+110 
+43.31 
+254 
+-7.87 
+School 
+of 
+Enginee
+ring 
+355 
+25.12 
+661 
+46.78 
+397 
+28.10 
+1413 
+-21.66 
+School 
+of Law 
+131 
+26.73 
+238 
+48.57 
+121 
+24.69 
+490 
+-21.84 
+School 
+of 
+Busines
+s 
+115 
+28.89 
+176 
+44.22 
+107 
+26.88 
+398 
+-15.33 
+School 
+of 
+Science
+s 
+21 
+39.62 
+11 
+20.75 
+21 
+39.62 
+53 
+18.87 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+IIC 
+ 
+IIC 
+ 
+PROMO
+TOR 
+PROMOT
+OR% 
+DETRAC
+TOR 
+DETRACT
+OR% 
+PASS
+IVE 
+PASSI
+VE % 
+TOTAL 
+RESPON
+DENT 
+NPS 
+School of 
+Educatio
+n 
+& 
+Humaniti
+es 
+50 
+19.69 
+93 
+36.61 
+111 
+43.70 
+254 
+-16.93 
+School of 
+Engineer
+ing 
+351 
+24.84 
+552 
+39.07 
+510 
+36.09 
+1413 
+-14.23 
+School of 
+Law 
+129 
+26.33 
+226 
+46.12 
+135 
+27.55 
+490 
+-19.80 
+School of 
+Business 
+113 
+28.39 
+167 
+41.96 
+118 
+29.65 
+398 
+-13.57 
+School of 
+Sciences 
+17 
+32.08 
+16 
+30.19 
+20 
+37.74 
+53 
+1.89 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+PhD Program 
+NPS 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+PhD Program School Wise 
+  
+Detracto
+rs 
+Detracto
+r % 
+Prom
+oter 
+Promot
+er % 
+Passi
+ves 
+Total 
+Respon
+dents 
+NPS 
+SCORE 
+ 
+School 
+of 
+Engineering 
+9 
+21.43 
+22 
+52.38 
+11 
+42 
+30.95 
+ 
+School 
+of 
+Business 
+10 
+17.86 
+24 
+42.86 
+22 
+56 
+25.00 
+ 
+School 
+of 
+Education 
+& 
+Humanities 
+8 
+22.86 
+13 
+37.14 
+14 
+35 
+14.29 
+ 
+School 
+of 
+sciences 
+4 
+10.81 
+22 
+59.46 
+11 
+37 
+48.65 
+ 
+School of Law 
+14 
+29.79 
+19 
+40.43 
+14 
+47 
+10.64 
+ 
+OVERALL  
+45 
+20.74 
+100 
+46.08 
+72 
+217 
+25.35 
+ 
+ 
+ 
+The school-wise Net Promoter Score (NPS) for Ph.D. scholars shows clear variation across 
+different schools. SOSC has the highest NPS score of 48.65, indicating a very high level of 
+satisfaction and strong willingness among scholars to recommend the program. SOE follows with 
+a score of 30.95, reflecting good satisfaction but still significantly lower than SOSC. SOB records 
+a moderate score of 25.00, suggesting average satisfaction levels among scholars. In contrast, 
+SOED (14.29) and SOL (10.64) have relatively low NPS scores, which may indicate lower levels 
+of satisfaction and fewer promoters in these schools. Overall, the wide gap between the highest 
+and lowest scores highlights notable differences in the Ph.D. experience across schools and 
+suggests that institutions with lower NPS should focus on improving scholar support, resources, 
+and academic engagement. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+School of 
+Sciences 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+School of Sciences 
+ 
+ 
+ 
+Promo
+tors 
+%Prom
+oters 
+Detrac
+tors 
+%Detra
+ctor 
+Total 
+respon
+dent 
+NPS 
+Sco
+re 
+PASSI
+VES 
+PASSIV
+ES% 
+ 
+25 
+47.17 
+14 
+26.42 
+53 
+20.75 
+14 
+26.42 
+ 
+ 
+NPS SCORE:20.75 
+ 
+Services NPS 
+ 
+ 
+SCHOOL OF Sciences 
+ 
+PRO
+MOT
+OR 
+PROM
+OTOR
+% 
+DETR
+ACTO
+R 
+DETR
+ACTO
+R% 
+PA
+SSI
+VE 
+PA
+SSI
+VE 
+% 
+TOTA
+L 
+RESP
+ONDE
+NT 
+NPS 
+LIBRARY 
+16 
+30.19 
+15 
+28.30 
+22 
+41.
+51 
+53 
+1.89 
+academic 
+support 
+services 
+(laboratories 
+and learning 
+23 
+43.40 
+13 
+24.53 
+17 
+32.
+08 
+53 
+18.87 
+CURRICULUM 21 
+39.62 
+8 
+15.09 
+24 
+45.
+28 
+53 
+24.53 
+Campus Life  
+18 
+33.96 
+15 
+28.30 
+20 
+37.
+74 
+53 
+5.66 
+Personal 
+Well 
+Being 
+16 
+30.19 
+14 
+26.42 
+23 
+43.
+40 
+53 
+3.77 
+wi-fi,digital 
+portal 
+19 
+35.85 
+18 
+33.96 
+16 
+30.
+19 
+53 
+1.89 
+examination 
+21 
+39.62 
+5 
+9.43 
+27 
+50.
+94 
+53 
+30.19 
+campus 
+facilities:transp
+23 
+43.40 
+12 
+22.64 
+18 
+33.
+96 
+53 
+20.75 
+ort,hostel,cafet
+eria 
+university 
+reputation 
+21 
+39.62 
+11 
+20.75 
+21 
+39.
+62 
+53 
+18.87 
+registrar office 
+23 
+43.40 
+8 
+15.09 
+22 
+41.
+51 
+53 
+28.30 
+university 
+career or higher 
+studies 
+18 
+33.96 
+14 
+26.42 
+21 
+39.
+62 
+53 
+7.55 
+CRC 
+17 
+32.08 
+20 
+37.74 
+16 
+30.
+19 
+53 
+-5.66 
+Industry 
+interface 
+knowledge 
+partners 
+19 
+35.85 
+17 
+32.08 
+17 
+32.
+08 
+53 
+3.77 
+international 
+collaboration 
+17 
+32.08 
+13 
+24.53 
+23 
+43.
+40 
+53 
+7.55 
+IIC 
+17 
+32.08 
+16 
+30.19 
+20 
+37.
+74 
+53 
+1.89 
+Mentorship 
+25 
+47.17 
+11 
+20.75 
+17 
+32.
+08 
+53 
+26.42 
+ 
+ 
+The School of Sciences service-wise Net Promoter Score (NPS) highlights differences in 
+satisfaction across various university services. The examination process (30.19) and registrar 
+office services (28.30) receive the highest NPS scores, indicating that scholars are generally 
+satisfied with administrative and evaluation processes. Mentorship (26.42) and curriculum (24.53) 
+also show relatively strong performance, suggesting that academic guidance and course structure 
+are positively perceived. Moderate scores are observed for campus facilities (20.75), academic 
+support services (18.87), and university reputation (18.87), reflecting acceptable but improvable 
+satisfaction levels. However, several services record low NPS values, including campus life 
+(5.66), personal well-being support (3.77), industry interface (3.77), and international 
+collaboration (7.55), indicating limited engagement or support in these areas. The library (1.89), 
+Wi-Fi/digital portal (1.89), and IIC (1.89) have the lowest scores, suggesting significant scope for 
+improvement in infrastructure and digital services. Overall, while core academic and 
+administrative services perform relatively well, student experience, digital infrastructure, and 
+industry exposure require greater institutional focus. 
+ 
+ 
+ 
+Program Wise NPS 
+ 
+ 
+ 
+SCHOOL OF SCIENCES PROGRAM WISE -PG PROGRAM 
+ 
+PROMOT
+OR 
+PROMOT
+OR% 
+DETRACT
+OR 
+DETRACTO
+R% 
+PASSI
+VE 
+PASSI
+VE % 
+TOTAL 
+RESPOND
+ENT 
+NPS 
+PG 
+3 
+18.75 
+10 
+62.5 
+3 
+18.75 
+16 
+-59.5 
+PHD 
+22 
+59.46 
+4 
+10.81081 
+11 
+29.729
+73 
+37 
+48.65 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+SCHOOL OF 
+EDUCATION 
+& 
+HUMANITIES 
+ 
+ 
+ 
+ 
+ 
+ 
+School of Education & Humanities 
+ 
+ 
+  
+ye
+ar 
+Pro
+mot
+ors 
+%Pr
+omot
+ers 
+Detr
+acto
+rs 
+%Det
+racto
+r 
+Total 
+resp
+onde
+nt 
+NPS 
+Sco
+re 
+PAS
+SIV
+ES 
+PAS
+SIVE
+S% 
+School of 
+Education & 
+Humanities 
+20
+26 
+57 
+22.4
+4 
+107 
+42.13 254 
+-
+19.6
+9 
+91 
+35.83 
+ 
+School 
+yea
+r 
+Prom
+otors 
+%Pro
+moter
+s 
+Detra
+ctors 
+%Detr
+actor 
+Total 
+respo
+ndent 
+NPS 
+Score 
+School of 
+Education & 
+Humanities 
+202
+5 
+89 
+32.96 
+98 
+36.30 
+270 
+-3.33 
+ 
+The School of Education and Humanities shows a significant decline in Net Promoter 
+Score (NPS) over the observed years. In 2025, the NPS was -3.33, indicating a relatively 
+positive level of satisfaction and willingness among scholars to recommend the program. 
+However, the score dropped sharply to –19.69 in 2026, reflecting a substantial increase 
+in detractors and a decline in overall scholar satisfaction. This negative NPS suggests 
+that more respondents are dissatisfied than satisfied with their experience. The drastic 
+fall highlights potential concerns related to academic support, research environment, 
+facilities, or administrative services, and indicates an urgent need for the school to 
+investigate the underlying issues and implement corrective measures to improve the 
+overall Ph.D. scholar experience. 
+ 
+ 
+Service Wise NPS  
+ 
+ 
+ 
+PRO
+MOT
+OR 
+PROM
+OTOR
+% 
+DETR
+ACTO
+R 
+DETRA
+CTOR
+% 
+PA
+SSI
+VE 
+PA
+SSI
+VE 
+% 
+TOTAL 
+RESP
+ONDE
+NT 
+NPS 
+LIBRARY 
+46 
+18.11 
+125 
+49.21 
+83 
+32.
+68 
+254 
+-31.10 
+academic 
+support 
+services 
+(laboratories 
+and learning 
+52 
+20.47 
+116 
+45.67 
+86 
+33.
+86 
+254 
+-25.20 
+CURRICULUM 
+70 
+27.56 
+73 
+28.74 
+111 43.
+70 
+254 
+-1.18 
+Campus Life  
+73 
+28.74 
+89 
+35.04 
+92 
+36.
+22 
+254 
+-6.30 
+Personal 
+Well 
+Being 
+56 
+22.05 
+108 
+42.52 
+90 
+35.
+43 
+254 
+-20.47 
+wi-fi,digital 
+portal 
+44 
+17.32 
+134 
+52.76 
+76 
+29.
+92 
+254 
+-35.43 
+examination 
+70 
+27.56 
+81 
+31.89 
+103 40.
+55 
+254 
+-4.33 
+campus 
+facilities:transp
+ort,hostel,cafet
+eria 
+62 
+24.41 
+89 
+35.04 
+103 40.
+55 
+254 
+-10.63 
+university 
+reputation 
+62 
+24.41 
+82 
+32.28 
+110 43.
+31 
+254 
+-7.87 
+registrar office 
+65 
+25.59 
+84 
+33.07 
+105 41.
+34 
+254 
+-7.48 
+university 
+career or higher 
+studies 
+60 
+23.62 
+88 
+34.65 
+106 41.
+73 
+254 
+-11.02 
+CRC 
+44 
+17.32 
+107 
+42.13 
+103 40.
+55 
+254 
+-24.80 
+Industry 
+interface 
+knowledge 
+partners 
+52 
+20.47 
+118 
+46.46 
+84 
+33.
+07 
+254 
+-25.98 
+international 
+collaboration 
+49 
+19.29 
+104 
+40.94 
+101 39.
+76 
+254 
+-21.65 
+IIC 
+50 
+19.69 
+93 
+36.61 
+111 43.
+70 
+254 
+-16.93 
+Mentorship 
+75 
+29.53 
+88 
+34.65 
+91 
+35.
+83 
+254 
+-5.12 
+ 
+ 
+The School of Education & Humanities service-wise Net Promoter Score (NPS) indicates that 
+most services are receiving negative feedback from Ph.D. scholars, reflecting overall 
+dissatisfaction with several institutional facilities and support systems. The Wi-Fi and digital portal 
+(-35.43) and library services (-31.10) have the lowest NPS scores, highlighting major concerns 
+related to digital infrastructure and academic resources. Similarly, knowledge partners (-25.98), 
+academic support services/laboratories and learning (-25.20), and industry interface (-24.80) also 
+record strongly negative scores, suggesting limited research collaboration and external 
+engagement opportunities for scholars. Other areas such as personal well-being (-20.47), 
+international collaboration (-21.65), and IIC (-16.93) further reflect gaps in student support and 
+global exposure. 
+Moderately negative scores are seen in campus facilities (-10.63), university career or higher 
+studies support (-11.02), university reputation (-7.87), and registrar office services (-7.48), 
+indicating dissatisfaction but with relatively less severity. Comparatively, curriculum (-1.18), 
+campus life (-6.30), and mentorship (-5.12) show the least negative values, suggesting these 
+areas are closer to neutral satisfaction levels. Overall, the findings indicate that the School of 
+Education & Humanities needs substantial improvements in infrastructure, academic support 
+systems, digital services, and industry collaboration to enhance the overall Ph.D. scholar 
+experience. 
+ 
+Program Wise NPS 
+ 
+ 
+The School of Education & Humanities program-wise Net Promoter Score (NPS) shows notable 
+differences in satisfaction across programs. The Ph.D. program records a positive NPS of 14.29, 
+indicating relatively better satisfaction among doctoral scholars and a higher likelihood of them 
+recommending the program. In contrast, both PG (-33.33) and UG (-24.64) programs have 
+negative NPS scores, suggesting that a larger proportion of students in these programs are 
+dissatisfied. The PG program shows the lowest score, highlighting the highest level of 
+dissatisfaction among students. Overall, the results indicate that while the Ph.D. program 
+performs comparatively better, significant improvements are required in the UG and PG 
+programs, particularly in areas related to academic support, student experience, and institutional 
+services to enhance overall student satisfaction. 
+ 
+UG Program NPS-School of Education  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Prom
+otors 
+%Promot
+ers 
+Detract
+ors 
+%Detract
+or 
+Total 
+RESPONDEN
+T 
+NPS 
+Score 
+ 
+BA 
+BED 
+ 
+25 
+24.27 
+47 
+45.63 
+103 
+-21.36  
+BSC 
+BED 
+ 
+8 
+17.02 
+12 
+25.53 
+47 
+-8.51 
+ 
+BED 
+ 
+9 
+14.75 
+34 
+55.74 
+61 
+-40.98  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+BA.BED YEAR WISE NPS 
+ 
+ 
+year  Prom
+otors 
+%Promo
+ters 
+Detra
+ctors 
+%Detr
+actor 
+Total NPS 
+Score 
+passi
+ves 
+BA 
+BED 
+1 
+1 
+4.76190
+4762 
+15 
+71.428
+57 
+21 
+-
+66.66
+67 
+5 
+ 
+2 
+7 
+26.9230
+7692 
+10 
+38.461
+54 
+26 
+-
+11.53
+85 
+9 
+ 
+3 
+8 
+40 
+12 
+60 
+20 
+-20 
+0 
+ 
+4 
+9 
+25 
+10 
+27.777
+78 
+36 
+-
+2.777
+78 
+17 
+ 
+The B.A. B.Ed year-wise NPS data shows a clear improvement in student satisfaction as students 
+progress through the program. In Year 1, the NPS is extremely low at -66.67, indicating that a 
+large proportion of students are dissatisfied, likely due to challenges in adjusting to the new 
+academic environment, expectations, or lack of initial support. However, there is a significant 
+improvement in Year 2, where the NPS rises to -11.54, suggesting that students begin to adapt 
+to the course structure and college life. In Year 3, the NPS slightly declines to -20.00, which may 
+reflect increased academic pressure or challenges related to coursework and practical 
+requirements. By Year 4, the NPS improves considerably to -2.78, nearly reaching a neutral 
+score, indicating that final-year students are relatively more satisfied with the program. Overall, 
+the trend suggests that while first-year experience is a major concern, student satisfaction 
+gradually improves over time, highlighting the importance of strengthening support systems and 
+engagement during the initial year of the program. 
+ 
+ 
+ 
+ 
+ 
+B.sc B.eD Year Wise NPS 
+ 
+ 
+year Pro
+mot
+ors 
+%Prom
+oters 
+Detra
+ctors 
+%Detra
+ctor 
+Total 
+NPS 
+Scor
+e 
+pass
+ives 
+B.sc 
+B.ed 
+1 
+0 
+0 
+5 
+33.333 
+15 
+-33.3 9 
+ 
+2 
+2 
+14.285 
+4 
+28.571 
+14 
+-14.2 8 
+ 
+3 
+3 
+50 
+3 
+50 
+6 
+0 
+1 
+ 
+4 
+3 
+30 
+0 
+0 
+10 
+30 
+6 
+ 
+The B.Sc B.Ed year-wise NPS analysis shows a strong improvement in student satisfaction as 
+students progress through the program. In Year 1, the NPS is -33.33, indicating that many 
+students are dissatisfied during the initial stage of the course, possibly due to adjustment 
+challenges, academic pressure, or unmet expectations. In Year 2, the NPS improves significantly 
+to -12.50, suggesting that students begin to adapt better to the curriculum and institutional 
+environment. The most notable change occurs in Year 3, where the NPS rises to +18.75, 
+indicating a shift from negative to positive sentiment, with promoters now outnumbering 
+detractors. This positive score reflects improved student experience, greater engagement, and 
+possibly increased confidence as students move closer to completing the program. Overall, the 
+trend highlights that while early-year experience needs improvement, student satisfaction 
+strengthens considerably in the later stages of the program. 
+ 
+ 
+B.eD Year Wise NPS 
+ 
+year 
+Prom
+otors 
+%Promot
+ers 
+Detract
+ors 
+%Detract
+or 
+Total 
+NPS 
+Score 
+ 
+BED 
+1 
+1 
+5 
+11 
+55 
+20 
+-50 
+ 
+2 
+8 
+19.5121
+9512 
+23 
+56.0975
+6098 
+41 
+-36.5 
+ 
+ 
+ 
+The B.Ed year-wise NPS analysis shows an improvement in student satisfaction from Year 1 to 
+Year 2, although the scores remain negative overall. In Year 1, the NPS is -50, indicating a high 
+level of dissatisfaction among students, with detractors significantly outnumbering promoters. 
+This could be due to challenges such as adapting to the program structure, academic workload, 
+or initial expectations not being met. In Year 2, the NPS improves to -36.59, showing a positive 
+shift in perception as students progress through the course and become more familiar with the 
+curriculum and teaching environment. Despite this improvement, the score still indicates that 
+dissatisfaction persists among a considerable number of students. Overall, the trend suggests 
+that student experience improves over time, but there is a strong need to enhance support, 
+engagement, and academic experience—especially during the first year—to improve overall 
+program satisfaction. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+SCHOOL OF 
+BUSINESS 
+ 
+ 
+ 
+ 
+ 
+ 
+SCHOOL OF BUSINESS 
+ 
+ 
+ 
+yea
+r 
+Prom
+otors 
+%Pro
+moter
+s 
+Detra
+ctors 
+%Detr
+actor 
+Total 
+respo
+ndent 
+NPS 
+Score 
+School of 
+Business 
+202
+6 
+108 
+27.14 
+191 
+47.99 
+398 
+-20.85 
+School of 
+Management & 
+commerce 
+202
+5 
+108 
+23.632
+39 
+225 
+49.234
+13567 
+457 
+-25.60 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+SERVICE WISE NPS 
+ 
+SCHOOL OF Business 
+ 
+PROM
+OTOR 
+PROM
+OTOR
+% 
+DETR
+ACTO
+R 
+DETRA
+CTOR% 
+PAS
+SIV
+E 
+PAS
+SIV
+E % 
+TOTAL 
+RESPO
+NDENT 
+NPS 
+LIBRARY 
+108 
+27.14 
+181 
+45.48 
+109 
+27.3
+9 
+398 
+-18.34 
+academic 
+support services 
+(laboratories and 
+learning 
+113 
+28.39 
+194 
+48.74 
+91 
+22.8
+6 
+398 
+-20.35 
+CURRICULUM 
+134 
+33.67 
+117 
+29.40 
+147 
+36.9
+3 
+398 
+4.27 
+Campus Life  
+132 
+33.17 
+159 
+39.95 
+107 
+26.8
+8 
+398 
+-6.78 
+Personal Well 
+Being 
+118 
+29.65 
+167 
+41.96 
+113 
+28.3
+9 
+398 
+-12.31 
+wi-fi,digital 
+portal 
+107 
+26.88 
+221 
+55.53 
+70 
+17.5
+9 
+398 
+-28.64 
+examination 
+137 
+34.42 
+141 
+35.43 
+120 
+30.1
+5 
+398 
+-1.01 
+campus 
+facilities:transpo
+rt,hostel,cafeteri
+a 
+125 
+31.41 
+144 
+36.18 
+129 
+32.4
+1 
+398 
+-4.77 
+university 
+reputation 
+115 
+28.89 
+176 
+44.22 
+107 
+26.8
+8 
+398 
+-15.33 
+registrar office 
+138 
+34.67 
+151 
+37.94 
+109 
+27.3
+9 
+398 
+-3.27 
+university career 
+or higher studies 
+114 
+28.64 
+184 
+46.23 
+100 
+25.1
+3 
+398 
+-17.59 
+CRC 
+108 
+27.14 
+202 
+50.75 
+88 
+22.1
+1 
+398 
+-23.62 
+Industry 
+interface 
+knowledge 
+partners 
+106 
+26.63 
+193 
+48.49 
+99 
+24.8
+7 
+398 
+-21.86 
+international 
+collaboration 
+112 
+28.14 
+172 
+43.22 
+114 
+28.6
+4 
+398 
+-15.08 
+IIC 
+113 
+28.39 
+167 
+41.96 
+118 
+29.6
+5 
+398 
+-13.57 
+Mentorship 
+150 
+37.69 
+144 
+36.18 
+104 
+26.1
+3 
+398 
+1.51 
+ 
+ 
+The School of Business service-wise NPS analysis shows that most services have 
+negative scores, indicating overall dissatisfaction among students, with only a few 
+areas showing slightly positive feedback. Curriculum (4.27) and Mentorship (1.51) 
+are the only services with positive NPS, suggesting that students generally appreciate the 
+academic structure and the guidance they receive from mentors. However, several 
+operational and support services show significant dissatisfaction. The Wi-Fi/Digital 
+Portal (-28.64) records the lowest NPS, indicating major concerns regarding digital 
+infrastructure and accessibility. Other areas with very low scores include Industry 
+Interface/CRC (-23.62), Laboratories and Learning (-20.35), and International 
+Collaboration (-21.86), which suggests that students feel limited exposure to practical 
+learning, industry interaction, and global opportunities. Additionally, services such as 
+Career or Higher Studies Support (-17.59), University Reputation (-15.33), IIC (-
+13.57), and Personal Wellbeing (-12.31) also reflect moderate dissatisfaction. Core 
+campus services like Library, Campus Life, Examination, and Registrar Office show 
+relatively smaller negative scores but still indicate room for improvement. Overall, the 
+insights highlight that academic components are relatively stronger, while 
+infrastructure, industry engagement, digital services, and student support systems 
+require significant improvement to enhance the overall student experience. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+PROGRAM WISE NPS 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+SCHOOL OF BUSINESS PROGRAM WISE  
+ 
+ 
+PROMO
+TOR 
+PROMOT
+OR% 
+DETRAC
+TOR 
+DETRACT
+OR% 
+TOTAL 
+RESPOND
+ENT 
+NP
+S 
+ 
+PG 
+11 
+19.30 
+25 
+43.86 
+57 
+-
+24.
+56 
+ 
+PH
+D 
+24 
+42.86 
+10 
+17.86 
+56 
+25.
+00 
+ 
+UG 
+73 
+25.61 
+155 
+54.39 
+285 
+-
+28.
+77 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
