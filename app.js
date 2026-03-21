@@ -96,21 +96,15 @@ function initNavigation() {
 // ── Filters ──────────────────────────────────────────────────
 function initFilters() {
   const filterSchool = document.getElementById("filter-school");
-  const filterProgram = document.getElementById("filter-program");
+  const filterDept = document.getElementById("filter-dept");
   const deptFilterContainer = document.getElementById("dept-filter-container");
 
   filterSchool.addEventListener("change", (e) => {
     const school = e.target.value;
 
-    // Update program dropdown
-    filterProgram.innerHTML = '<option value="all">All Programs</option>';
-    if (school !== "all" && npsData.programs[school]) {
-      npsData.programs[school].forEach(prog => {
-        const opt = document.createElement("option");
-        opt.value = prog;
-        opt.textContent = prog;
-        filterProgram.appendChild(opt);
-      });
+    // Reset department filter when school changes
+    if (filterDept) {
+      filterDept.value = "all";
     }
 
     // Show department filter only for SOE
@@ -119,7 +113,67 @@ function initFilters() {
     } else {
       deptFilterContainer.classList.add("hide");
     }
+
+    // Update KPI cards and charts based on selected school
+    updateDashboardData(school, "all");
   });
+
+  // Department filter listener (for SOE)
+  if (filterDept) {
+    filterDept.addEventListener("change", (e) => {
+      const dept = e.target.value;
+      const currentSchool = filterSchool.value;
+      
+      // Only update if SOE is selected
+      if (currentSchool === "SOE") {
+        updateDashboardData(currentSchool, dept);
+      }
+    });
+  }
+}
+
+// ── Update Dashboard Data Based on School/Department Filters
+function updateDashboardData(school, dept = "all") {
+  if (school === "all") {
+    // Show overall data across all schools
+    updateKPICards(npsData.years["2026"].overall);
+    renderSchoolNpsComparison();
+    renderRespondentDoughnut();
+    renderDeptNps();
+  } else if (school === "SOE" && dept !== "all") {
+    // Show data for selected department in SOE
+    const deptData = npsData.years["2026"].departments_SOE[dept];
+    if (deptData) {
+      // For departments, we only have NPS data, not detailed student counts
+      // Display NPS and approximate distribution
+      const kpiData = {
+        nps: deptData.nps,
+        promoters: deptData.nps >= 0 ? 40 : 20,  // Approximation for visualization
+        passives: 30,
+        detractors: deptData.nps >= 0 ? 30 : 50
+      };
+      updateKPICards(kpiData);
+      renderDeptComparisonFiltered(dept);
+      renderRespondentDoughnutFiltered(kpiData);
+    }
+  } else {
+    // Show data for selected school
+    const schoolData = npsData.years["2026"].schools[school];
+    if (schoolData) {
+      // Calculate percentages for KPI cards
+      const total = schoolData.promoters + schoolData.passives + schoolData.detractors;
+      const kpiData = {
+        promoters: (schoolData.promoters / total) * 100,
+        passives: (schoolData.passives / total) * 100,
+        detractors: (schoolData.detractors / total) * 100,
+        nps: schoolData.nps
+      };
+      updateKPICards(kpiData);
+      renderSchoolComparisonFiltered(school);
+      renderRespondentDoughnutFiltered(kpiData);
+      renderDeptNps();
+    }
+  }
 }
 
 // ── Populate Text Content ────────────────────────────────────
@@ -255,6 +309,117 @@ function renderAllCharts() {
   renderPromoterCount();
   renderSchoolOnly("chart-only-2025", "2025", "rgba(244,63,94,0.75)");
   renderSchoolOnly("chart-only-2026", "2026", "rgba(139,92,246,0.75)");
+}
+
+// ── Update KPI Cards ─────────────────────────────────────────
+function updateKPICards(data) {
+  const kpiNps = document.getElementById("kpi-nps");
+  const kpiPromoters = document.getElementById("kpi-promoters");
+  const kpiPassives = document.getElementById("kpi-passives");
+  const kpiDetractors = document.getElementById("kpi-detractors");
+
+  if (kpiNps) kpiNps.textContent = data.nps.toFixed(2);
+  if (kpiPromoters) kpiPromoters.textContent = data.promoters.toFixed(2) + "%";
+  if (kpiPassives) kpiPassives.textContent = data.passives.toFixed(2) + "%";
+  if (kpiDetractors) kpiDetractors.textContent = data.detractors.toFixed(2) + "%";
+
+  // Update progress bars
+  animateBar("kpi-nps-bar", 80);
+  animateBar("kpi-pro-bar", data.promoters);
+  animateBar("kpi-pas-bar", data.passives);
+  animateBar("kpi-det-bar", data.detractors);
+}
+
+// ── Render School Comparison for Filtered School ──────────────
+function renderSchoolComparisonFiltered(school) {
+  const ctx = getCtx("schoolNpsChart");
+  if (!ctx) return;
+  
+  const labels = ["2025", "2026"];
+  const d25 = [npsData.years["2025"].schools[school].nps];
+  const d26 = [npsData.years["2026"].schools[school].nps];
+
+  // Destroy existing chart if it exists
+  if (CHARTS.schoolNps) CHARTS.schoolNps.destroy();
+
+  CHARTS.schoolNps = new Chart(ctx, {
+    type: "bar",
+    data: {
+      labels,
+      datasets: [
+        { label: `${school} 2025 NPS`, data: d25, backgroundColor: "rgba(220,38,38,0.75)", borderRadius: 6, borderSkipped: false },
+        { label: `${school} 2026 NPS`, data: d26, backgroundColor: "rgba(37,99,235,0.8)",  borderRadius: 6, borderSkipped: false }
+      ]
+    },
+    options: {
+      responsive: true, maintainAspectRatio: false,
+      animation: { duration: 1200, easing: "easeOutQuart" },
+      scales: AXIS_OPTIONS,
+      plugins: { legend: LEGEND_OPT }
+    }
+  });
+}
+
+// ── Render Doughnut Chart for Filtered School ────────────────
+function renderRespondentDoughnutFiltered(kpiData) {
+  const ctx = getCtx("respondentBreakdownChart");
+  if (!ctx) return;
+
+  // Destroy existing chart if it exists
+  if (CHARTS.doughnut) CHARTS.doughnut.destroy();
+
+  CHARTS.doughnut = new Chart(ctx, {
+    type: "doughnut",
+    data: {
+      labels: ["Promoters", "Passives", "Detractors"],
+      datasets: [{
+        data: [kpiData.promoters, kpiData.passives, kpiData.detractors],
+        backgroundColor: ["#059669", "#d97706", "#dc2626"],
+        borderWidth: 2,
+        borderColor: "#ffffff",
+        hoverOffset: 8
+      }]
+    },
+    options: {
+      responsive: true, maintainAspectRatio: false,
+      cutout: "72%",
+      animation: { animateRotate: true, duration: 1400, easing: "easeOutQuart" },
+      plugins: {
+        legend: { ...LEGEND_OPT, display: true },
+        tooltip: { callbacks: { label: (ctx) => ` ${ctx.label}: ${ctx.raw.toFixed(2)}%` } }
+      }
+    }
+  });
+}
+
+// ── Render Department Comparison (CSE, ECE, ME, R_AI) ────────
+function renderDeptComparisonFiltered(dept) {
+  const ctx = getCtx("schoolNpsChart");
+  if (!ctx) return;
+
+  const labels = ["2025", "2026"];
+  const d25 = [npsData.years["2025"].departments_SOE[dept]?.nps ?? 0];
+  const d26 = [npsData.years["2026"].departments_SOE[dept]?.nps ?? 0];
+
+  // Destroy existing chart if it exists
+  if (CHARTS.schoolNps) CHARTS.schoolNps.destroy();
+
+  CHARTS.schoolNps = new Chart(ctx, {
+    type: "bar",
+    data: {
+      labels,
+      datasets: [
+        { label: `${dept} 2025 NPS`, data: d25, backgroundColor: "rgba(220,38,38,0.75)", borderRadius: 6, borderSkipped: false },
+        { label: `${dept} 2026 NPS`, data: d26, backgroundColor: "rgba(37,99,235,0.8)",  borderRadius: 6, borderSkipped: false }
+      ]
+    },
+    options: {
+      responsive: true, maintainAspectRatio: false,
+      animation: { duration: 1200, easing: "easeOutQuart" },
+      scales: AXIS_OPTIONS,
+      plugins: { legend: LEGEND_OPT }
+    }
+  });
 }
 
 function getCtx(id) {
